@@ -1,0 +1,37 @@
+# Image processing and isolated character recognition
+
+**Mustak ahamed sk** · **BWU/BCA/23/762**
+
+[Open the notebook](Mustak_ahamed_sk_Image_Processing.ipynb) · [12 lab exercises](Mustak_ahamed_sk_BWU_BCA_23_762_Image_Processing_Lab_Results.pdf) · [Recognition report](Mustak_ahamed_sk_Recognition_Report.pdf)
+
+![Examples of correct and incorrect predictions](predictions.png)
+
+| Test | Correct | Accuracy |
+| --- | ---: | ---: |
+| Handwritten digits from scikit-learn | 350 / 360 | 97.22% |
+| Generated uppercase letters in an unseen font | 242 / 416 | 58.17% |
+
+The models expect one isolated symbol per image. The letter result measures a change in typeface. Handwritten letters, connected words and full pages have not been evaluated.
+
+## Google Colab
+
+Download the notebook, open [Colab](https://colab.research.google.com/), choose **File → Upload notebook** and run all cells. The default image is the flower sample bundled with scikit-learn. Set `UPLOAD = True` for your own photograph. The last cell downloads the 13-page lab report. Colab library versions can change the rendered letters. Use OpenCV 4.12 for comparable results.
+
+## Local run with Python 3.12
+
+```sh
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python lab.py
+python recognition.py
+python report.py
+```
+
+The scripts overwrite the matching output files in the working directory. The report uses the measured results and checks the error counts before rendering. Update the discussion if the experiment changes.
+
+For custom inputs, run `python lab.py photo.jpg` or `python recognition.py digits digit.png`. Replace `digits` with `letters` for uppercase letters. Use a close crop with a plain border. The recognition script retrains both models each time. See [metrics.json](metrics.json) for per-class results and confusion matrices.
+
+## Sources
+
+The lab adapts the supplied Colab exercises by Shombhunath Karan. The project paper follows the supplied PDF format. The recognition experiment uses scikit-learn's digits dataset, OpenCV Hershey fonts and support vector classifiers. See the report for references. The flower photograph is scikit-learn's sample flower.jpg [from Flickr](https://www.flickr.com/photos/vultilion/6056698931/), credited in the dataset README to danielbuechele under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The lab shows the original and processed variants.
