@@ -11,7 +11,7 @@ from sklearn.metrics import classification_report, confusion_matrix
 from sklearn.model_selection import train_test_split
 from sklearn.svm import SVC
 
-AUTHOR = "Mustak ahamed sk"
+AUTHOR = "Mustak Ahamed Sk"
 CODE = "BWU/BCA/23/762"
 
 

@@ -14,7 +14,7 @@ from recognition import AUTHOR, CODE, normalize
 data = json.load(open('metrics.json'))
 digits, letters = data['digits'], data['letters']
 assert (digits['errors'], letters['errors']) == (10, 174), "Update the analysis for this run"
-c = Canvas('Mustak_ahamed_sk_Recognition_Report.pdf', pagesize=(595,842))
+c = Canvas('Mustak_Ahamed_Sk_Recognition_Report.pdf', pagesize=(595,842))
 title = 'Handwritten Digit and Character Recognition System'
 c.setAuthor(AUTHOR)
 c.setTitle(title)

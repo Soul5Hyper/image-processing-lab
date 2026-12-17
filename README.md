@@ -1,8 +1,8 @@
 # Image processing and isolated character recognition
 
-**Mustak ahamed sk** · **BWU/BCA/23/762**
+**Mustak Ahamed Sk** · **BWU/BCA/23/762**
 
-[Open the notebook](Mustak_ahamed_sk_Image_Processing.ipynb) · [12 lab exercises](Mustak_ahamed_sk_BWU_BCA_23_762_Image_Processing_Lab_Results.pdf) · [Recognition report](Mustak_ahamed_sk_Recognition_Report.pdf)
+[Open the notebook](Mustak_Ahamed_Sk_Image_Processing.ipynb) · [12 lab exercises](Mustak_Ahamed_Sk_BWU_BCA_23_762_Image_Processing_Lab_Results.pdf) · [Recognition report](Mustak_Ahamed_Sk_Recognition_Report.pdf)
 
 ![Examples of correct and incorrect predictions](predictions.png)
 

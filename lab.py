@@ -15,7 +15,7 @@ else:
     def display(figure):
         pass
 
-STUDENT_NAME = "Mustak ahamed sk"
+STUDENT_NAME = "Mustak Ahamed Sk"
 STUDENT_CODE = "BWU/BCA/23/762"
 MAX_SIDE = 1200
 
