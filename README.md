@@ -15,7 +15,7 @@ The models expect one isolated symbol per image. The letter result measures a ch
 
 ## Google Colab
 
-Download the notebook, open [Colab](https://colab.research.google.com/), choose **File → Upload notebook** and run all cells. The default image is the flower sample bundled with scikit-learn. Set `UPLOAD = True` for your own photograph. The last cell downloads the 13-page lab report. Colab library versions can change the rendered letters. Use OpenCV 4.12 for comparable results.
+Download the notebook, open [Colab](https://colab.research.google.com/), choose **File → Upload notebook** and run all cells. Choose one image when prompted or set `UPLOAD = False` for the saved flower example. The lab cell downloads the 13-page lab report. The final cell downloads a ZIP with both PDFs, predictions and metrics. All source code is embedded in the notebook. Colab library versions can change the rendered letters. Use OpenCV 4.12 for comparable results.
 
 ## Local run with Python 3.12
 
