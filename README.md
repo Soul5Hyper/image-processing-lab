@@ -15,7 +15,9 @@ The models expect one isolated symbol per image. The letter result measures a ch
 
 ## Google Colab
 
-Download the notebook, open [Colab](https://colab.research.google.com/), choose **File → Upload notebook** and run all cells. Choose one image when prompted or set `UPLOAD = False` for the saved flower example. The lab cell downloads the 13-page lab report. The final cell downloads a ZIP with both PDFs, predictions and metrics. All source code is embedded in the notebook. Colab library versions can change the rendered letters. Use OpenCV 4.12 for comparable results.
+[Open in Colab](https://colab.research.google.com/github/Soul5Hyper/image-processing-lab/blob/main/Mustak_Ahamed_Sk_Image_Processing.ipynb). Run **Setup** once and then run any assignment. Each assignment prints the student name and code, prompts for a JPG, PNG or TIFF, and displays lettered panels. For watershed segmentation go straight to Assignment 12.
+
+Set `MODE = "reuse"` in Setup to upload once or `MODE = "sample"` to reproduce the saved flower examples. Run all 12 exercises before exporting the PDF. Continue through the recognition and report cells to download the results ZIP.
 
 ## Local run with Python 3.12
 
